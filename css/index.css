@@ -1,0 +1,60 @@
+body{
+    background-color: aliceblue;
+}
+section h3 {
+    font-family: "Amita",serif;
+    color: aquamarine;
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+section h4 {
+
+    font-family: "Rozha One",serif;
+    color: beige;
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 550px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-image {
+    width: 100px;
+    height: 600px;
+    display: none;
+
+}
+
+.carousel-image.active {
+    display: block;
+}
+
+.carousel-btn{
+    position: absolute;
+    top: 50%;
+    transform: translatey(-50%);
+    background-color: rgb(13, 38, 150);
+    color: azure;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px;
+    cursor: pointer;
+    font-size: 40px;
+
+}
+.carousel-btn.prev {
+    left:10px;
+
+}
+.carousel-btn.next {
+    right: 10px;
+}
